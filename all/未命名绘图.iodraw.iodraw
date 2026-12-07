@@ -34,6 +34,9 @@
         <mxCell id="_MfAjcbS46NrIqJCKvg9-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="_MfAjcbS46NrIqJCKvg9-4" target="_MfAjcbS46NrIqJCKvg9-19">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="_MfAjcbS46NrIqJCKvg9-4" target="_MfAjcbS46NrIqJCKvg9-23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-4" value="启动顺序" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="370" y="145" width="120" height="30" as="geometry" />
         </mxCell>
@@ -65,10 +68,10 @@
           <mxGeometry x="530" y="277" width="140" height="30" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-19" value="M4" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="530" y="125" width="120" height="30" as="geometry" />
+          <mxGeometry x="530" y="122" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-23" value="M7" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="530" y="170" width="120" height="30" as="geometry" />
+          <mxGeometry x="530" y="167" width="120" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
