@@ -37,6 +37,9 @@
         <mxCell id="_MfAjcbS46NrIqJCKvg9-11" value="记录动了哪些原有文件，新增了哪些文件" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="500" y="235" width="120" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-12" value="合并一个模块&lt;span style=&quot;background-color: initial;&quot;&gt;在本地进行测试，不在工程中测试&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="280" width="140" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
