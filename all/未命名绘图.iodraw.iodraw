@@ -31,14 +31,20 @@
         <mxCell id="_MfAjcbS46NrIqJCKvg9-9" value="从移植完STSW-RTKLIB库开始" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="370" y="200" width="120" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="_MfAjcbS46NrIqJCKvg9-10" target="_MfAjcbS46NrIqJCKvg9-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="_MfAjcbS46NrIqJCKvg9-10" target="_MfAjcbS46NrIqJCKvg9-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-10" value="逐个模块合并" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="370" y="250" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-11" value="记录动了哪些原有文件，新增了哪些文件" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="530" y="230" width="120" height="30" as="geometry" />
+          <mxGeometry x="530" y="227" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-12" value="合并一个模块&lt;span style=&quot;background-color: initial;&quot;&gt;在本地进行测试，不在工程中测试&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="530" y="275" width="140" height="30" as="geometry" />
+          <mxGeometry x="530" y="272" width="140" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
