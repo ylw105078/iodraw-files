@@ -1,0 +1,79 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) ioDraw.com/3.6.1 Chrome/124.0.6367.49 Electron/30.0.0 Safari/537.36" version="24.7.17">
+  <diagram name="第 1 页" id="FRvQjfpBoFxvYEypgLOS">
+    <mxGraphModel dx="683" dy="398" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="_MfAjcbS46NrIqJCKvg9-1" target="_MfAjcbS46NrIqJCKvg9-2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="_MfAjcbS46NrIqJCKvg9-1" target="_MfAjcbS46NrIqJCKvg9-3" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="_MfAjcbS46NrIqJCKvg9-1" target="_MfAjcbS46NrIqJCKvg9-4" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" parent="1" source="_MfAjcbS46NrIqJCKvg9-1" target="_MfAjcbS46NrIqJCKvg9-8" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-1" value="搞清楚原有zephyr工程" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="160" y="80" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-2" value="结构划分" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="370" y="45" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-3" value="构建" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="370" y="95" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-20" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="_MfAjcbS46NrIqJCKvg9-4" target="_MfAjcbS46NrIqJCKvg9-19" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="_MfAjcbS46NrIqJCKvg9-4" target="_MfAjcbS46NrIqJCKvg9-19" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-22" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" parent="1" source="_MfAjcbS46NrIqJCKvg9-4" target="_MfAjcbS46NrIqJCKvg9-19" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-24" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="_MfAjcbS46NrIqJCKvg9-4" target="_MfAjcbS46NrIqJCKvg9-23" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-4" value="启动顺序" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="370" y="145" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="_MfAjcbS46NrIqJCKvg9-8" target="_MfAjcbS46NrIqJCKvg9-9" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-16" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="_MfAjcbS46NrIqJCKvg9-8" target="_MfAjcbS46NrIqJCKvg9-10" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-8" value="将现有的紧组合开发一步步重新放入zephyr工程" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="160" y="213" width="160" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-9" value="从移植完STSW-RTKLIB库开始" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="370" y="204" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="_MfAjcbS46NrIqJCKvg9-10" target="_MfAjcbS46NrIqJCKvg9-11" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="_MfAjcbS46NrIqJCKvg9-10" target="_MfAjcbS46NrIqJCKvg9-12" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-10" value="逐个模块合并" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="370" y="254" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-11" value="记录动了哪些原有文件，新增了哪些文件" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="232" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-12" value="合并一个模块&lt;span style=&quot;background-color: initial;&quot;&gt;在本地进行测试，不在工程中测试&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="277" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-19" value="M4" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="122" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-23" value="M7" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="530" y="167" width="120" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
