@@ -97,6 +97,9 @@
         <mxCell id="laVda5CyNrqDuwCWRtrb-3" value="性能测试" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="370" y="390" width="120" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="laVda5CyNrqDuwCWRtrb-12" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="laVda5CyNrqDuwCWRtrb-4" target="laVda5CyNrqDuwCWRtrb-11">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
         <mxCell id="laVda5CyNrqDuwCWRtrb-4" value="精度" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="380" width="40" height="20" as="geometry" />
         </mxCell>
@@ -104,7 +107,10 @@
           <mxGeometry x="530" y="410" width="40" height="20" as="geometry" />
         </mxCell>
         <mxCell id="laVda5CyNrqDuwCWRtrb-11" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="580" y="375" width="60" height="30" as="geometry" />
+          <mxGeometry x="600" y="375" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="laVda5CyNrqDuwCWRtrb-13" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="610" y="385" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
