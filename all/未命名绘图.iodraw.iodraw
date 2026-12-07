@@ -31,8 +31,8 @@
         <mxCell id="_MfAjcbS46NrIqJCKvg9-9" value="从移植完STSW-RTKLIB库开始" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="370" y="200" width="120" height="30" as="geometry" />
         </mxCell>
-        <mxCell id="_MfAjcbS46NrIqJCKvg9-10" value="启动顺序" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="390" y="165" width="120" height="30" as="geometry" />
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-10" value="逐个模块合并" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="370" y="250" width="120" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
