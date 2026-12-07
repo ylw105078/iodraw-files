@@ -59,10 +59,10 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-8" value="将现有的紧组合开发一步步重新放入zephyr工程" style="rounded=0;whiteSpace=wrap;html=1;strokeWidth=2;" parent="1" vertex="1">
-          <mxGeometry x="160" y="221" width="160" height="60" as="geometry" />
+          <mxGeometry x="160" y="220" width="160" height="60" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-9" value="从移植完STSW-RTKLIB库开始" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="370" y="212" width="120" height="30" as="geometry" />
+          <mxGeometry x="370" y="211" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-13" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" parent="1" source="_MfAjcbS46NrIqJCKvg9-10" target="_MfAjcbS46NrIqJCKvg9-11" edge="1">
           <mxGeometry relative="1" as="geometry" />
@@ -71,13 +71,13 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-10" value="逐个模块合并，&lt;div&gt;并作必要的修改&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="370" y="262" width="120" height="30" as="geometry" />
+          <mxGeometry x="370" y="261" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-11" value="记录动了哪些原有文件，新增了哪些文件" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="530" y="240" width="120" height="30" as="geometry" />
+          <mxGeometry x="530" y="239" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-12" value="合并一个模块&lt;span style=&quot;background-color: initial;&quot;&gt;在本地进行测试，不在工程中测试&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="530" y="285" width="140" height="30" as="geometry" />
+          <mxGeometry x="530" y="284" width="140" height="30" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-19" value="M4" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
           <mxGeometry x="530" y="128" width="40" height="20" as="geometry" />
@@ -123,6 +123,9 @@
         </mxCell>
         <mxCell id="laVda5CyNrqDuwCWRtrb-13" value="室内试验" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="600" y="404" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="laVda5CyNrqDuwCWRtrb-19" value="车载实验" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+          <mxGeometry x="610" y="385" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
