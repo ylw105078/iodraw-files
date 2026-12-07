@@ -68,10 +68,13 @@
           <mxGeometry x="530" y="277" width="140" height="30" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-19" value="M4" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="530" y="122" width="40" height="20" as="geometry" />
+          <mxGeometry x="530" y="128" width="40" height="20" as="geometry" />
         </mxCell>
         <mxCell id="_MfAjcbS46NrIqJCKvg9-23" value="M7" style="rounded=1;whiteSpace=wrap;html=1;" parent="1" vertex="1">
-          <mxGeometry x="530" y="167" width="40" height="20" as="geometry" />
+          <mxGeometry x="530" y="173" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="laVda5CyNrqDuwCWRtrb-1" value="将现有的紧组合开发一步步重新放入zephyr工程" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="170" y="223" width="160" height="60" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
