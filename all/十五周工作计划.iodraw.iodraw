@@ -109,11 +109,11 @@
         <mxCell id="laVda5CyNrqDuwCWRtrb-5" value="耗时" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="530" y="410" width="40" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="laVda5CyNrqDuwCWRtrb-11" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
+        <mxCell id="laVda5CyNrqDuwCWRtrb-11" value="车载实验" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
           <mxGeometry x="600" y="375" width="60" height="30" as="geometry" />
         </mxCell>
         <mxCell id="laVda5CyNrqDuwCWRtrb-13" value="Text" style="text;html=1;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;" vertex="1" parent="1">
-          <mxGeometry x="600" y="403" width="60" height="30" as="geometry" />
+          <mxGeometry x="600" y="404" width="60" height="30" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
