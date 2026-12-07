@@ -34,6 +34,9 @@
         <mxCell id="_MfAjcbS46NrIqJCKvg9-10" value="逐个模块合并" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="370" y="250" width="120" height="30" as="geometry" />
         </mxCell>
+        <mxCell id="_MfAjcbS46NrIqJCKvg9-11" value="记录动了哪些原有文件，新增了哪些文件" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="235" width="120" height="30" as="geometry" />
+        </mxCell>
       </root>
     </mxGraphModel>
   </diagram>
