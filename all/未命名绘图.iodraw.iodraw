@@ -8,7 +8,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-1" value="M7进入Arduino Bootloader" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="70" width="160" height="20" as="geometry" />
+          <mxGeometry x="320" y="70" width="160" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-9" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-2" target="hYQre9urj6b-MKn7qRJW-1">
           <mxGeometry relative="1" as="geometry" />
@@ -28,8 +28,8 @@
         <mxCell id="hYQre9urj6b-MKn7qRJW-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-7" target="hYQre9urj6b-MKn7qRJW-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hYQre9urj6b-MKn7qRJW-7" value="跳转到M7" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="230" width="120" height="20" as="geometry" />
+        <mxCell id="hYQre9urj6b-MKn7qRJW-7" value="跳转到M7&lt;span style=&quot;background-color: initial;&quot;&gt;应用复位入口&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="230" width="140" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-10" target="hYQre9urj6b-MKn7qRJW-16">
           <mxGeometry relative="1" as="geometry" />
