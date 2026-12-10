@@ -41,7 +41,7 @@
           <mxGeometry x="340" y="270" width="120" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-14" value="&lt;span style=&quot;background-color: initial;&quot;&gt;M7&amp;nbsp;&lt;/span&gt;main()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="490" y="270" width="120" height="20" as="geometry" />
+          <mxGeometry x="490" y="270" width="70" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-16" target="hYQre9urj6b-MKn7qRJW-18">
           <mxGeometry relative="1" as="geometry" />
@@ -76,6 +76,9 @@
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-24" value="满足升级条件" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="345" y="110" width="110" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="hYQre9urj6b-MKn7qRJW-31" value="&lt;span style=&quot;background-color: initial;&quot;&gt;M7&amp;nbsp;&lt;/span&gt;main()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="280" width="70" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
