@@ -19,8 +19,8 @@
         <mxCell id="hYQre9urj6b-MKn7qRJW-2" value="上电/复位" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="340" y="30" width="120" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="hYQre9urj6b-MKn7qRJW-3" value="&amp;nbsp;→ 留在 USB DFU 模式" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="490" y="70" width="210" height="20" as="geometry" />
+        <mxCell id="hYQre9urj6b-MKn7qRJW-3" value="留在 USB DFU 模式" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="490" y="70" width="120" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-8" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-5" target="hYQre9urj6b-MKn7qRJW-7">
           <mxGeometry relative="1" as="geometry" />
