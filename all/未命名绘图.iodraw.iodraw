@@ -4,9 +4,6 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="hYQre9urj6b-MKn7qRJW-6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-1" target="hYQre9urj6b-MKn7qRJW-5">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-1" value="Arduino Bootloader" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="340" y="70" width="120" height="20" as="geometry" />
         </mxCell>
@@ -57,6 +54,9 @@
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-20" value="M4 采集 → M7 处理 → COM1 输出" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="340" y="330" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hYQre9urj6b-MKn7qRJW-25" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-24" target="hYQre9urj6b-MKn7qRJW-3">
+          <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-24" value="满足升级条件" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="510" y="110" width="110" height="40" as="geometry" />
