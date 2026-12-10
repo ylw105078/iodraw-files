@@ -38,7 +38,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-10" value="M7&amp;nbsp;&lt;span style=&quot;background-color: initial;&quot;&gt;Zephyr 初始化&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="276" width="120" height="20" as="geometry" />
+          <mxGeometry x="340" y="276" width="220" height="134" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-14" value="&lt;span style=&quot;background-color: initial;&quot;&gt;M7&amp;nbsp;&lt;/span&gt;main()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="490" y="276" width="70" height="20" as="geometry" />
