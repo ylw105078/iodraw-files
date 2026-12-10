@@ -55,8 +55,8 @@
         <mxCell id="hYQre9urj6b-MKn7qRJW-18" value="启动 M4&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="340" y="350" width="120" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="hYQre9urj6b-MKn7qRJW-20" value="M4 采集 → M7 处理 → COM1 输出" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="410" width="120" height="30" as="geometry" />
+        <mxCell id="hYQre9urj6b-MKn7qRJW-20" value="M4 的 Zephyr 初始化" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="390" width="120" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-24" target="hYQre9urj6b-MKn7qRJW-5">
           <mxGeometry relative="1" as="geometry" />
