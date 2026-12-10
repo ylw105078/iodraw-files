@@ -29,7 +29,7 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-7" value="跳转到M7&lt;span style=&quot;background-color: initial;&quot;&gt;应用复位入口&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="230" width="140" height="20" as="geometry" />
+          <mxGeometry x="330" y="230" width="140" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-10" target="hYQre9urj6b-MKn7qRJW-16">
           <mxGeometry relative="1" as="geometry" />
@@ -40,7 +40,7 @@
         <mxCell id="hYQre9urj6b-MKn7qRJW-10" value="Zephyr 初始化" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="340" y="270" width="120" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="hYQre9urj6b-MKn7qRJW-14" value="main()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="hYQre9urj6b-MKn7qRJW-14" value="&lt;span style=&quot;background-color: initial;&quot;&gt;M7&amp;nbsp;&lt;/span&gt;main()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="490" y="270" width="120" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-16" target="hYQre9urj6b-MKn7qRJW-18">
