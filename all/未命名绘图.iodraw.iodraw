@@ -23,13 +23,13 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-5" value="正常启动应用" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="170" width="120" height="20" as="geometry" />
+          <mxGeometry x="340" y="210" width="120" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-7" target="hYQre9urj6b-MKn7qRJW-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-7" value="跳转到M7" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="210" width="120" height="20" as="geometry" />
+          <mxGeometry x="340" y="250" width="120" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-10" target="hYQre9urj6b-MKn7qRJW-16">
           <mxGeometry relative="1" as="geometry" />
@@ -38,28 +38,33 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-10" value="Zephyr 初始化" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="250" width="120" height="20" as="geometry" />
+          <mxGeometry x="340" y="290" width="120" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-14" value="main()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="490" y="250" width="120" height="20" as="geometry" />
+          <mxGeometry x="490" y="290" width="120" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-16" target="hYQre9urj6b-MKn7qRJW-18">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-16" value="初始化串口、配置、算法及核间通信" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="290" width="120" height="30" as="geometry" />
+          <mxGeometry x="340" y="330" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-18" target="hYQre9urj6b-MKn7qRJW-20">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-18" value="启动 M4 采集核 → 握手 → 发送采集命令" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="340" width="120" height="30" as="geometry" />
+          <mxGeometry x="340" y="380" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-20" value="M4 采集 → M7 处理 → COM1 输出" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="390" width="120" height="30" as="geometry" />
+          <mxGeometry x="340" y="430" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-27" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-24" target="hYQre9urj6b-MKn7qRJW-5">
           <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="hYQre9urj6b-MKn7qRJW-30" value="否" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="hYQre9urj6b-MKn7qRJW-27">
+          <mxGeometry x="-0.3593" y="3" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-28" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-24" target="hYQre9urj6b-MKn7qRJW-3">
           <mxGeometry relative="1" as="geometry" />
