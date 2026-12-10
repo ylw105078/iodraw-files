@@ -19,9 +19,6 @@
         <mxCell id="hYQre9urj6b-MKn7qRJW-2" value="上电/复位" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="340" y="30" width="120" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="hYQre9urj6b-MKn7qRJW-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-3" target="hYQre9urj6b-MKn7qRJW-14">
-          <mxGeometry relative="1" as="geometry" />
-        </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-3" value="满足升级条件 → 留在 USB DFU 模式" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="490" y="70" width="210" height="20" as="geometry" />
         </mxCell>
@@ -63,6 +60,9 @@
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-20" value="M4 采集 → M7 处理 → COM1 输出" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="340" y="330" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="hYQre9urj6b-MKn7qRJW-24" value="" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="510" y="110" width="180" height="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
