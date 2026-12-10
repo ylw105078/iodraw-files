@@ -86,8 +86,8 @@
         <mxCell id="hYQre9urj6b-MKn7qRJW-31" value="&lt;span style=&quot;background-color: initial;&quot;&gt;M4&amp;nbsp;&lt;/span&gt;main()" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="490" y="390" width="70" height="20" as="geometry" />
         </mxCell>
-        <mxCell id="hYQre9urj6b-MKn7qRJW-35" value="M4 的 Zephyr 初始化" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="490" width="120" height="20" as="geometry" />
+        <mxCell id="hYQre9urj6b-MKn7qRJW-35" value="双核握手" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="340" y="430" width="120" height="20" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
