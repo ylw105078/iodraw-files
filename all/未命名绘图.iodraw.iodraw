@@ -47,12 +47,12 @@
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-16" value="初始化串口、配置、算法及核间通信" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
-          <mxGeometry x="340" y="310" width="200" height="20" as="geometry" />
+          <mxGeometry x="300" y="310" width="200" height="20" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="hYQre9urj6b-MKn7qRJW-18" target="hYQre9urj6b-MKn7qRJW-20">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="hYQre9urj6b-MKn7qRJW-18" value="启动 M4 采集核 → 握手 → 发送采集命令" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+        <mxCell id="hYQre9urj6b-MKn7qRJW-18" value="启动 M4&amp;nbsp;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
           <mxGeometry x="340" y="360" width="120" height="30" as="geometry" />
         </mxCell>
         <mxCell id="hYQre9urj6b-MKn7qRJW-20" value="M4 采集 → M7 处理 → COM1 输出" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
